@@ -1,0 +1,14 @@
+.header {
+    height: 60px;
+    padding: 0 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-bottom: 1px solid #d0d0d0;
+}
+
+.header__input {
+    width: 300px;
+    min-width: 300px;
+}
